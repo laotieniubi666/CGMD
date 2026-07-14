@@ -1,0 +1,33 @@
+seed: 2026
+device: cuda
+image_size: 64
+num_scales: 4
+
+model:
+  channels: 64
+  time_dim: 96
+
+training:
+  epochs: 50
+  batch_size: 16
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  num_workers: 4
+  train_samples: 20000
+  val_samples: 2000
+  texture_strength: 0.08
+  loss_weights:
+    flow: 1.0
+    discrete: 1.0
+    attributes: 0.5
+    cycle: 1.0
+    energy: 0.2
+    tangent: 0.01
+
+sampling:
+  steps: 30
+  grammar_guidance: 0.6
+  proximal_iterations: 1
+  proximal_eta: 0.10
+  projection_every: 1

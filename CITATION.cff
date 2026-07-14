@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the original CGMD paper and this reference implementation when using the code."
+title: "CGMD Public Reference Implementation"
+type: software
+version: 0.1.0
+date-released: 2026-07-14
+license: Apache-2.0
+authors:
+  - name: "CGMD Reference Implementation Contributors"
+preferred-citation:
+  type: article
+  title: "Structure-Aware Generation of Intangible-Heritage Patterns: Encoding Craft Grammar into Controllable Diffusion"
+  authors:
+    - family-names: "Yi"
+      given-names: "Meiqi"

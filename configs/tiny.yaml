@@ -1,0 +1,33 @@
+seed: 2026
+device: cpu
+image_size: 16
+num_scales: 2
+
+model:
+  channels: 16
+  time_dim: 32
+
+training:
+  epochs: 1
+  batch_size: 4
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  num_workers: 0
+  train_samples: 32
+  val_samples: 8
+  texture_strength: 0.06
+  loss_weights:
+    flow: 1.0
+    discrete: 1.0
+    attributes: 0.5
+    cycle: 0.8
+    energy: 0.05
+    tangent: 0.0
+
+sampling:
+  steps: 8
+  grammar_guidance: 0.6
+  proximal_iterations: 1
+  proximal_eta: 0.08
+  projection_every: 4

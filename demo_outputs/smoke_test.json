@@ -1,0 +1,33 @@
+{
+  "spec": {
+    "symmetry": 6,
+    "repeat": 4,
+    "motif": "leaf",
+    "adjacency": "alternating",
+    "border": "anchored",
+    "mirror": "off",
+    "phase": 0.0,
+    "scale": 0.08
+  },
+  "initial_energy": 0.27027517557144165,
+  "final_energy": 0.26586660742759705,
+  "energy_history": [
+    0.27027517557144165,
+    0.2662771940231323,
+    0.26586660742759705
+  ],
+  "projection_diagnostics": [
+    {
+      "tangent_norm": 0.0,
+      "normal_norm": 0.0,
+      "correction_norm": 0.02192295715212822,
+      "jacobian_rank": 5
+    },
+    {
+      "tangent_norm": 0.0,
+      "normal_norm": 0.0,
+      "correction_norm": 0.009620202705264091,
+      "jacobian_rank": 5
+    }
+  ]
+}
